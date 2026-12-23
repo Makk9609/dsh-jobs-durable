@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "持久作业",
+    "description": "让后台作业在 DSH 重启后继续运行，并按原 jobId 找回状态和输出。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

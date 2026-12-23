@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Durable Bash",
+    "description": "Runs background commands outside the DSH process and saves their output."
+  }
+}

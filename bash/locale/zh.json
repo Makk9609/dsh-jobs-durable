@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "持久 Bash",
+    "description": "让后台命令脱离 DSH 进程运行，并保存输出。"
+  }
+}

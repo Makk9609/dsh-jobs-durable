@@ -1,0 +1,24 @@
+# dsh-jobs-durable：后台作业的持久化与 Bash 执行。
+# 出厂的 jobs / bash-sandbox 两行由本 bundle 替换。
+
+- id: jobs
+  disabled: true
+
+- id: bash-sandbox
+  disabled: true
+
+- insert:
+    - id: jobs-registry
+      name: 'dsh-jobs-durable/jobs'
+      config:
+        root: !!js dshHomePath('storages', 'jobs')
+        maxConcurrentJobsPerOwner: 10
+        logPollMs: 200
+        recordRetentionMs: 604800000
+        graceMs: 3000
+
+    - id: bash-executor
+      name: 'dsh-jobs-durable/bash'
+      config:
+        timeoutMs: 60000
+        graceMs: 3000

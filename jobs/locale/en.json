@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Job persistence",
+    "description": "Persists job state and output so jobs can be found again by their original id after a restart."
+  }
+}

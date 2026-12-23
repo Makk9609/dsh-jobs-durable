@@ -1,0 +1,47 @@
+{
+  "name": "dsh-jobs-durable",
+  "version": "0.2.1",
+  "type": "module",
+  "description": "Keeps DSH background Bash jobs running across restarts and preserves their job ids, state, and output.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Makk9609/dsh-jobs-durable.git"
+  },
+  "homepage": "https://github.com/Makk9609/dsh-jobs-durable#readme",
+  "icon": "./icon.svg",
+  "license": "LicenseRef-MITNC-1.0",
+  "exports": {
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./jobs": "./jobs/index.js",
+    "./jobs/icon": "./jobs/icon.svg",
+    "./jobs/locale/*.json": "./jobs/locale/*.json",
+    "./bash": "./bash/index.js",
+    "./bash/icon": "./bash/icon.svg",
+    "./bash/locale/*.json": "./bash/locale/*.json"
+  },
+  "files": [
+    "jobs",
+    "bash",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

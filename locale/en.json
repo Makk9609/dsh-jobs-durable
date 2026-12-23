@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Durable jobs",
+    "description": "Keeps background jobs running across DSH restarts and preserves their ids, state, and output.",
+    "detail": "docs/DETAIL.md"
+  }
+}
